@@ -12,4 +12,4 @@ The site lives in the repository `reflectionsonxai/reflectionsonxai.github.io` a
 
 Search `index.html` for `TODO`:
 
-- talk titles and the room
+- talk titles
