@@ -12,5 +12,4 @@ The site lives in the repository `reflectionsonxai/reflectionsonxai.github.io` a
 
 Search `index.html` for `TODO`:
 
-- poster notification date
 - talk titles and the room
