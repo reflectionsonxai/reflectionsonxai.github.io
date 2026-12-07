@@ -87,17 +87,6 @@
   .facts { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 0; padding: 0; list-style: none; font-size: 15px; }
   .facts strong { font-weight: 600; }
 
-  .cfp-banner {
-    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px;
-    margin-top: 32px; padding: 18px 22px; border-radius: 10px;
-    background: var(--accent-soft); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
-    color: var(--text); text-decoration: none;
-  }
-  .cfp-banner:hover { border-color: var(--accent); }
-  .cfp-cta {
-    background: var(--accent); color: var(--bg); font-weight: 600; font-size: 15px;
-    padding: 8px 16px; border-radius: 6px; white-space: nowrap;
-  }
   section { padding: 52px 0; border-bottom: 1px solid var(--line); }
   section:last-of-type { border-bottom: 0; }
   h2 { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-size: 28px; margin: 0 0 20px; }
@@ -135,10 +124,8 @@
   td { padding: 11px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
   td:first-child { width: 130px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; padding-right: 16px; }
   tr:last-child td { border-bottom: 0; }
+  .talk { display: block; font-family: "Source Serif 4", Georgia, serif; font-style: italic; color: var(--muted); }
   .note { font-size: 14px; color: var(--muted); margin-top: 12px; }
-
-  .callout { background: var(--accent-soft); border-radius: 10px; padding: 16px 20px; margin: 20px 0; }
-  .callout p:last-child { margin-bottom: 0; }
 
   footer { padding: 36px 0 56px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
 
@@ -155,7 +142,6 @@
     <a href="#about">About</a>
     <a href="#speakers">Speakers</a>
     <a href="#schedule">Schedule</a>
-    <a href="#posters">Call for Posters</a>
     <a href="#organizers">Organizers</a>
     <a href="#contact">Contact</a>
   </div>
@@ -231,11 +217,6 @@
 
 <main class="wrap">
 
-<a class="cfp-banner" href="#posters">
-  <span><strong>Call for posters is open.</strong> We welcome accepted papers and 4-page extended abstracts.</span>
-  <span class="cfp-cta">See the call &rarr;</span>
-</a>
-
 <section id="about">
   <h2>About</h2>
   <p>
@@ -294,42 +275,15 @@
   <h2>Schedule</h2>
   <table>
     <tr><td>14:00–14:05</td><td>Opening remarks: framing and the overarching questions</td></tr>
-    <tr><td>14:05–14:30</td><td>Timo Freiesleben</td></tr>
-    <tr><td>14:30–15:00</td><td>Hadas Orgad</td></tr>
-    <tr><td>15:00–15:30</td><td>Tim van Erven</td></tr>
-    <tr><td>15:30–15:55</td><td>Lesia Semenova</td></tr>
+    <tr><td>14:05–14:30</td><td>Timo Freiesleben<span class="talk">Think Small: Why XAI Should Chase Practical Purposes, Not Elusive Ideals</span></td></tr>
+    <tr><td>14:30–15:00</td><td>Hadas Orgad<span class="talk">Why I'm Bullish on Interpretability</span></td></tr>
+    <tr><td>15:00–15:30</td><td>Tim van Erven<span class="talk">What it takes to fill the XAI toolbox</span></td></tr>
+    <tr><td>15:30–15:55</td><td>Lesia Semenova<span class="talk">Title TBA</span></td></tr>
     <tr><td>15:55–16:00</td><td>Closing remarks</td></tr>
     <tr><td>16:00–17:00</td><td>Poster session (part of the ELLIS UnConference poster session)</td></tr>
   </table>
-</section>
-
-<section id="posters">
-  <h2>Call for Posters</h2>
-  <p>
-    We invite posters offering critical perspectives on explainability and interpretability: its foundations, practical
-    impact, and future directions. All paradigms are welcome, from feature attributions to mechanistic interpretability,
-    and from theory to philosophy.
-  </p>
-
-  <h3>What you can submit</h3>
-  <ul>
-    <li><strong>A paper already accepted elsewhere</strong> (a conference, journal, or workshop) that fits the theme, or</li>
-    <li><strong>An extended abstract</strong> of up to 4 pages (excluding references). Work in progress is welcome.</li>
-  </ul>
-
-  <h3>Selection</h3>
-  <p>
-    Submissions are evaluated for fit with the theme; if spots run short, we will select among them.
-    Contributions are non-archival. Posters must be A1 portrait.
-  </p>
-
-  <h3>How to submit</h3>
-  <div class="callout">
-    <p><strong>Submission form:</strong> <a href="https://tally.so/r/laBA1k" target="_blank" rel="noopener">tally.so/r/laBA1k</a></p>
-    <p>Please note that the form does not send confirmation emails, so please don't worry if you don't receive one after submitting.</p>
-  </div>
   <p class="note">
-   If you want to attend, please register for the ELLIS UnConference through the
+    If you want to attend, please register for the ELLIS UnConference through the
     <a href="https://ellisunconference2026.dakini-pco.com" target="_blank" rel="noopener">official registration form</a>.
   </p>
 </section>
@@ -373,7 +327,7 @@
 <section id="contact">
   <h2>Contact</h2>
   <p>
-    For questions about the session or the call for posters, please contact Maximilian Thiessen at
+    For questions about the session, please contact Maximilian Thiessen at
     <a href="mailto:maximilian.thiessen@uni-tuebingen.de">maximilian.thiessen@uni-tuebingen.de</a>.
   </p>
 </section>
